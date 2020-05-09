@@ -1,6 +1,11 @@
 # LIKE query
+### case sensitive .like
 ```python
 items = await Model.query.where(Model.name.like(f'%{name}%')).gino.all()
+```
+### case insensitive .ilike
+```python
+items = await Model.query.where(Model.name.ilike(f'%{name}%')).gino.all()
 ```
 
 # AND query
