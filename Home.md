@@ -8,3 +8,10 @@ items = await Model.query.where(Model.name.like(f'%{name}%')).gino.all()
 ```python
 items = await Model.query.where(Model.guild_id == guild_id).where(Model.name == name).gino.all()
 ```
+
+# Ordering
+```python
+await Model.query.order_by(Model.column.asc()).gino.all()
+await Model.query.order_by(Model.column.desc()).gino.all()
+
+```
